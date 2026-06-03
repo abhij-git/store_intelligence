@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "/Users/abhi0203/.gemini/antigravity/scratch/store-intelligence/datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "16f1a2796b4e415c750551114bdca3c612e12817096f74bb653412bd01158c77",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

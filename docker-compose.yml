@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./store_intelligence.db:/workspace/store_intelligence.db
+      - ./data:/workspace/data
+      - ./app:/workspace/app
+      - ./pipeline:/workspace/pipeline
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    ports:
+      - "3000:3000"
+    depends_on:
+      - app
+    restart: unless-stopped
