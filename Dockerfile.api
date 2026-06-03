@@ -23,7 +23,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy application source
 COPY app/ ./app/
-COPY data/ ./data/
 
 EXPOSE 8000
 
